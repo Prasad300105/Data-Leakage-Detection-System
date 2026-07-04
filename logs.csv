@@ -1,0 +1,76 @@
+
+aadhar,High Risk,10,Allowed,2026-06-26,16:28:46
+hello,High Risk,0,Safe,2026-06-26,16:30:27
+aadhar is 123456781234,High Risk,30,Safe,2026-06-26,16:30:43
+aadhar:123456789012,High Risk,10,Safe,2026-06-26,16:31:26
+aadhar:123412341234,High Risk,10,Safe,2026-06-26,16:31:40
+aadhar is 123412341234,High Risk,30,Safe,2026-06-26,16:31:59
+aadhar is 123412351234,High Risk,30,Safe,2026-06-26,16:35:27
+aadhar is 123412341234,High Risk,30,Safe,2026-06-26,16:36:33
+aadhar is 123412341234,High Risk,30,Safe,2026-06-26,16:40:39
+"aadhar is 123412341234
+",High Risk,30,Safe,2026-06-26,16:41:30
+aadhar is 123412341234,High Risk,30,Safe,2026-06-26,16:42:49
+adhar is 123412341234,High Risk,20,Safe,2026-06-26,16:43:55
+aadhar is 123412341234,High Risk,30,Safe,2026-06-26,16:47:47
+aadhar is 123412341234,High Risk,30,Safe,2026-06-26,16:49:56
+aadhar is 123412341234,High Risk,10,Safe,2026-06-26,16:53:58
+aadhar is 123412341234,High Risk,30,Safe,2026-06-26,16:55:02
+"aadhar is 123412341234
+",High Risk,10,Safe,2026-06-26,16:56:51
+aadhar is 123412341234 ,High Risk,10,Safe,2026-06-26,17:01:39
+aadhar is 123412341234 ,High Risk,10,Allowed,2026-06-26,17:01:39
+meet me at 6 pm,Medium Risk,10,Safe,2026-06-26,17:02:30
+suffering with fever,High Risk,0,Safe,2026-06-26,17:03:04
+iam happpy today,High Risk,10,Safe,2026-06-26,17:04:59
+ happpy today,High Risk,0,Safe,2026-06-26,17:05:30
+hi,High Risk,0,Safe,2026-06-26,17:05:39
+iam happy today,High Risk,10,Safe,2026-06-26,17:06:33
+hi,High Risk,0,Safe,2026-06-26,17:07:13
+iam happy today,High Risk,20,Safe,2026-06-26,17:07:22
+iam happy today,High Risk,20,Allowed,2026-06-26,17:07:22
+may i come in mam,High Risk,0,Safe,2026-06-26,17:08:07
+iam,High Risk,10,Safe,2026-06-26,17:08:21
+hello,High Risk,0,Safe,2026-06-27,10:10:53
+meeting at 6 pm,Safe,10,Safe,2026-06-27,10:11:22
+meeting at 6 pm,Safe,10,Allowed,2026-06-27,10:11:22
+aadhar,High Risk,10,Safe,2026-06-27,10:13:19
+aadhar,High Risk,10,Allowed,2026-06-27,10:13:19
+my salary is 60k,High Risk,10,Safe,2026-06-27,10:14:14
+my salary is 60k,High Risk,10,Safe,2026-06-27,10:20:24
+salary is 60k,High Risk,10,Safe,2026-06-27,10:23:31
+salary 80k,High Risk,10,Safe,2026-06-27,10:31:12
+aadhar,High Risk,10,Safe,2026-06-27,10:32:35
+pan,High Risk,10,Safe,2026-06-27,10:32:43
+fever,High Risk,0,Safe,2026-06-27,10:32:52
+fever,High Risk,0,Safe,2026-06-27,10:34:01
+classification,High Risk,0,Safe,2026-06-27,10:34:17
+classification,High Risk,0,Safe,2026-06-27,10:34:20
+salary 60k,High Risk,10,Safe,2026-06-27,10:34:28
+salary 60k,High Risk,10,Safe,2026-06-27,10:35:18
+iam,High Risk,10,Safe,2026-06-27,10:35:27
+i am,High Risk,0,Safe,2026-06-27,10:35:35
+hello,High Risk,0,Safe,2026-06-27,10:36:26
+schedule at 8pm,High Risk,10,Safe,2026-06-27,10:36:41
+salary credited,High Risk,0,Safe,2026-06-27,10:37:04
+hello how are you,High Risk,0,Safe,2026-06-30,14:27:25
+tomorrow im going to europe,High Risk,20,Safe,2026-06-30,14:27:44
+tomorrow im going to europe,High Risk,20,Blocked,2026-06-30,14:27:44
+im happy today,High Risk,10,Safe,2026-06-30,14:51:30
+im happy today,High Risk,10,Allowed,2026-06-30,14:51:30
+im happy today,High Risk,10,Safe,2026-06-30,14:54:09
+happy,High Risk,0,Safe,2026-06-30,14:55:22
+happy,High Risk,0,Safe,2026-06-30,14:55:49
+happy,High Risk,0,Safe,2026-06-30,14:56:36
+i dont have it,High Risk,0,Safe,2026-06-30,14:56:59
+aadhar happy,High Risk,10,Safe,2026-06-30,14:57:39
+aadhar,High Risk,10,Safe,2026-06-30,14:59:49
+aadhar,High Risk,10,Safe,2026-06-30,15:00:40
+aadhar,High Risk,10,Safe,2026-06-30,15:01:00
+aadhar,High Risk,10,Safe,2026-06-30,15:05:35
+aadhar,High Risk,10,Safe,2026-06-30,15:12:37
+aadhar,High Risk,10,Safe,2026-06-30,15:13:13
+aadhar,High Risk,10,Safe,2026-06-30,15:16:07
+aadhar,High Risk,10,Safe,2026-06-30,15:18:28
+aadhar,High Risk,10,Safe,2026-06-30,15:19:30
+aadhar,High Risk,10,Safe,2026-06-30,15:23:31
